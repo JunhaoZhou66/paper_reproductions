@@ -1,0 +1,10 @@
+This person has purchased these beauty products [HistoryHere] recently. Please predict the next beauty product this person will buy. Choose the answer from the following 20 product names: [CansHere]. Answer:
+This person has recently purchased [HistoryHere]. Can you predict the next beauty product he/she will buy? Choose the answer from the provided options: [CansHere]. Answer:
+After purchasing [HistoryHere], which beauty product do you think this person will buy next? Select the answer from the following options: [CansHere]. Answer:
+Based on the person's recent beauty purchases from [HistoryHere], which product would you recommend for her/his next purchase? Choose one from the available options: [CansHere]. Answer:
+The person has been buying [HistoryHere] lately. Can you suggest the next beauty product she/he should buy from the provided list: [CansHere]? Answer:
+Given that the person has purchased [HistoryHere] recently, which beauty product would you recommend he/she buy next from the available options: [CansHere]? Answer:
+Based on the person's recent beauty preferences for [HistoryHere], which product do you think this person will choose next from the given options: [CansHere]? Answer:
+Having purchased [HistoryHere] already, what do you expect this person to buy next? Choose one from the list of options: [CansHere]. Answer:
+Considering the person's purchase history includes [HistoryHere], which beauty product do you think this person will buy next from the available options [CansHere]? Answer:
+Given the person's recent beauty purchases of [HistoryHere], can you predict the next product she/he will buy? Choose the answer from the options: [CansHere]. Answer:

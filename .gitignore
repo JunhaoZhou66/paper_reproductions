@@ -1,0 +1,51 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Model checkpoints and outputs
+output/
+output_dir/
+checkpoints/
+*.safetensors
+*.pt
+*.bin
+*.ckpt
+
+# Data files
+*.csv
+*.json
+!config/**/*.json
+!DecodingMatters/code/*.json
+!S-DPO/config/*.json
+*.zip
+*.tar.gz
+*.parquet
+tmp/
+amazon_beauty_processed/
+amazon_data/
+sample_data/
+
+# Wandb
+wandb/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# HuggingFace cache
+.cache/
+.hf_home/
+
+# Claude settings
+.claude/
